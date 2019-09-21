@@ -1,6 +1,7 @@
 Here are some example uses.
 More to come!
 
+Please let me know if you come up with something cool!
 
 # An automation which displays a camera feed when a human is detected:
 By [@scstraus](https://github.com/scstraus)
