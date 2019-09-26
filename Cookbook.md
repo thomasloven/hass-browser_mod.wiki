@@ -22,3 +22,40 @@ By [@scstraus](https://github.com/scstraus)
         entity_id: camera.main
         deviceID:
           - 12345678-12345678
+```
+
+# Displaying a popup via a script
+Browser_mod will replace `this` with the current deviceID in the `deviceID` field of *any* service call from the frontend.
+That can let e.g. a script know which device called it:
+
+`scripts.yaml`
+```
+test_popup:
+  sequence:
+    - service: browser_mod.command
+      data_template:
+        command: close-popup
+        deviceID: ["{{ ','.join(deviceID) }}"]
+    - service: browser_mod.command
+      data_template:
+        command: popup
+        deviceID: ["{{ ','.join(deviceID) }}"]
+        title: Testing script
+        card:
+          type: entities
+          entities:
+            - light.bed_light
+```
+`ui-lovelace.yaml`
+```yaml
+...
+  - type: entity-button
+    entity: sun.sun
+    tap_action:
+      action: call-service
+      service: script.test_popup
+      service_data:
+        deviceID:
+          - this
+...
+```
