@@ -34,7 +34,7 @@ test_popup:
   sequence:
     - service: browser_mod.popup
       data_template:
-        deviceID: {{ deviceID }}
+        deviceID: "{{ deviceID }}"
         title: Testing script
         card:
           type: entities
