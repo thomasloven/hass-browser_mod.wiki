@@ -88,8 +88,19 @@ views:
         entity: light.bed_light
         tap_action:
           action: call-service
-          service: browser_mod.command
+          service: browser_mod.popup
           service_data:
-            command: popup
-            deviceID: [this]
+            deviceID: this
             <<: *bed_light_card
+
+      - type: entities
+        title: This card only works if card-mod is installed
+        entities:
+          - entity: light.kitchen_lights
+            tap_action:
+              action: call-service
+              service: browser_mod.popup
+              service_data:
+                deviceID: this
+                <<: *bed_light_card
+```
