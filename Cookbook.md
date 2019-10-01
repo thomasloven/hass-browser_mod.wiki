@@ -32,14 +32,9 @@ That can let e.g. a script know which device called it:
 ```
 test_popup:
   sequence:
-    - service: browser_mod.command
+    - service: browser_mod.popup
       data_template:
-        command: close-popup
-        deviceID: ["{{ ','.join(deviceID) }}"]
-    - service: browser_mod.command
-      data_template:
-        command: popup
-        deviceID: ["{{ ','.join(deviceID) }}"]
+        deviceID: {{ deviceID }}
         title: Testing script
         card:
           type: entities
