@@ -6,7 +6,7 @@ Please let me know if you come up with something cool!
 # An automation which displays a camera feed when a human is detected:
 By [@scstraus](https://github.com/scstraus)
 
-```
+```yaml
 - id: popup_camera_when_human_detected
   alias: Popup Camera When Human Detected
   hide_entity: true
@@ -29,7 +29,7 @@ Browser_mod will replace `this` with the current deviceID in the `deviceID` fiel
 That can let e.g. a script know which device called it:
 
 `scripts.yaml`
-```
+```yaml
 test_popup:
   sequence:
     - service: browser_mod.popup
@@ -61,7 +61,7 @@ If you've moved from popup card, you may already have some cards defined in your
 Note that node anchors only work in [yaml mode](https://www.home-assistant.io/lovelace/yaml-mode/) and can only be called in the same file as they are defined.
 
 `ui-lovelace.yaml`
-```
+```yaml
 title: My awesome lovelace interface
 views:
   - title: My view
