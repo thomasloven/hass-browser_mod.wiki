@@ -1,3 +1,9 @@
+# THIS ONLY APPLIES TO BROWSER MOD 1.5 OR EARLIER
+
+---
+
+
+
 Here are some example uses.
 More to come!
 
