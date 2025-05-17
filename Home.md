@@ -1,3 +1,3 @@
 Welcome to the hass-browser_mod wiki!
 
-- [Cookbook (v1)](/thomasloven/hass-browser_mod/wiki/Cookbook)
+- [Cookbook (v1.5 and earlier)](/thomasloven/hass-browser_mod/wiki/Cookbook)
