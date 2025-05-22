@@ -153,7 +153,7 @@ sequence:
       - action: browser_mod.javascript
         data:
           browser_id:
-            - e37643b8cd031cfb006c04181ac31758
+            {{ service_browser }}
           code: |
             {{ javascriptCommand }}
       - action: browser_mod.notification
