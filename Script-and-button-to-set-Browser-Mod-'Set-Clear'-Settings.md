@@ -152,7 +152,7 @@ sequence:
             {{ commandList | join(';') }}                      
       - action: browser_mod.javascript
         data:
-          browser_id:
+          browser_id: |
             {{ service_browser }}
           code: |
             {{ javascriptCommand }}
