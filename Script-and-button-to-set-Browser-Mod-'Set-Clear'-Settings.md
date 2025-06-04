@@ -63,7 +63,7 @@ sequence:
       passing browser_id as THIS which browser mod allows
     variables:
       service_browser: |
-        {{ iif(service_browser, service_browser, browser_id) }}
+        {{ iif(service_browser|default(None), service_browser, browser_id) }}
       settingsDict: >
         { {%- for settingKey in settings %}{{settingKey}}: {{value}}, {% endfor
         -%} }
