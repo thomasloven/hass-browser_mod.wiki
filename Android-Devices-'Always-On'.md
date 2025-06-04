@@ -62,7 +62,7 @@ __NOTE__: for `command_launch_app` the `Display over other apps` permission need
       priority: high
 ```
 
-If browser mod visibility of a browser changes to `hidden`, `unknown` or `undefined`, you can try and automate sending `command_screen_on` follwed by `comand_launch_app`. __NOTE__: For the Samsung Galaxy Tab A9+, the sequence of `command_screen_on` followed by `comand_launch_app` was critical.
+If browser mod visibility of a browser changes to `hidden`, `unknown` or `undefined`, you can try and automate sending `command_screen_on` follwed by `command_launch_app`. __NOTE__: For the Samsung Galaxy Tab A9+, the sequence of `command_screen_on` followed by `command_launch_app` was critical.
 
 ##### Checking notifications received
 
