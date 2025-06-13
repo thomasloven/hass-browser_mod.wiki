@@ -65,7 +65,7 @@ sequence:
             { 'width': 1280, 'size': 'desktop' },
             { 'width': 999999, 'size': 'wide' },
           ]
-        %} {{ (breakpoints | selectattr('width', 'ge', width) | list | first
+        %} {{ (breakpoints | selectattr('width', 'gt', width) | list | first
         ).size }}
   - variables:
       navigation_path: |
