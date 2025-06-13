@@ -8,7 +8,7 @@ data:
   path: /my-dashboard/second-view
 ```
 
-But what if you wish to perform something more dynamic for all your Browsers, or for User who may be on different devices? Below is a broken down example that shows how you can achieve such using Default action and a script.
+But what if you wish to perform something more dynamic for all your Browsers, or for a User who may be on different devices? Below is a broken down example that shows how you can achieve such using Default action and a Home Assistant script.
 
 #### Browser ID to Device Entities to Desired Sensor
 
@@ -50,7 +50,7 @@ which can then be used in a `states()` call, or any other template function requ
 
 Based on this concept, we can create a script that allows for different default view based on Browser/Device width.
 
-#### Example Script
+#### Example Home Assistant Script
 
 ```yaml
 sequence:
