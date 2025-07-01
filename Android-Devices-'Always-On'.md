@@ -22,7 +22,7 @@ Some important notes:
 
 I have tested the best method to be able to wake up a device and start Home Assistant should it not stay in the foreground for any reason, though I found the `Keep screen on` setting to be reliable. You can wake up and start Home Assistant by using [Notification Commands](https://companion.home-assistant.io/docs/notifications/notification-commands) with the Android Companion App. Namely, `command_screen_on` and `command_launch_app`.
 
-Android Companion App notifications can be set to be delivered by Google Firebase Cloud Messaging (FCM) or direct )(Local Push) Websocket. As devices set to be wall panels are likely on the same network, Websocket delivery is preferred. However, as described later, FCM may be used as a fallback when the device dozes off. I found that when the notification was received via Websocket, the command was 100% timely and reliable. However, when received via FCM, there were delays, though repeating for a few tries was always successful in the end.
+Android Companion App notifications can be set to be delivered by Google Firebase Cloud Messaging (FCM) or direct (Local Push) Websocket. As devices set to be wall panels are likely on the same network, Websocket delivery is preferred. However, as described later, FCM may be used as a fallback when the device dozes off. I found that when the notification was received via Websocket, the command was 100% timely and reliable. However, when received via FCM, there were delays, though repeating for a few tries was always successful in the end.
 
 Best practices for Websocket delivery is to set `Always` for `Persistent connection`:
 
