@@ -12,9 +12,9 @@ Browser Mod Ghost allows for 'Ghosting' certain Browser Mod commands when using 
 
 Browser Mod Ghost settings are saved in session storage, so will remain set so long as the tab is kept open, even surving page refresh.
 
-__NOTE__: In most cases, using browser calls should alleviate any need for Browser Mod Ghost. However, if you are using automations to the Browser and/or using the Browser media player, you may find Browser Mod Ghost useful.
+__NOTE__: In most cases, using _[browser calls](https://github.com/thomasloven/hass-browser_mod/blob/master/documentation/services.md#a-note-about-targets)_ should alleviate any need for Browser Mod Ghost. However, if you are using automations to the Browser but don't want to target all tabs, or you are using the Browser media player, you may find Browser Mod Ghost useful.
 
-__IMPORTANT__: While Browser Mod Ghost javascript items have been throughly tested, please use at your own risk. 
+__IMPORTANT__: While Browser Mod Ghost javascript items have been throughly tested, use at your own risk. 
 
 ### Javascript
 
