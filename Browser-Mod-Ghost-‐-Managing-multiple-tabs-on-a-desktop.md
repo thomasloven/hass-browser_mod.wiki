@@ -48,7 +48,7 @@ document.body.addEventListener("ll-custom",(ev)=>{if(ev.detail.browser_mod_ghost
 window.browser_mod.sendUpdateOrig=window.browser_mod.sendUpdate;window.browser_mod.sendUpdate=function(d){if(window.browser_mod_ghost_commands?.['sendUpdate'])return;window.browser_mod.sendUpdateOrig(d)}
 ```
 
- - Patches Browser Mod update routine so as to be able to Ghost Updates.
+ - Patches Browser Mod sensor update routine so as to be able to Ghost Updates.
 
 ### Default action config
 
